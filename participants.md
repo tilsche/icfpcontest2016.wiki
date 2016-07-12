@@ -4,7 +4,7 @@ Liste Teilnehmer:
 | Name          | Freitag           | Samstag           | Sonntag           | Github    | Bemerkung |
 | ------------- | ----------------- | ----------------- | ----------------- | --------- | --------- |
 | Christian H.? |                   |                   |                   |           |           |
-| Mario B.?     |                   |                   |                   |           |           |
+| Mario B.      | ???               | 08 - 22           | 08 - 22           | bmario    |           |
 | Ronny B.?     |                   |                   |                   |           |           |
 | Sebastian O.  |                   |                   |                   |           |           |
 | Sven F.?      |                   |                   |                   |           |           |
