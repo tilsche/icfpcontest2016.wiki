@@ -3,9 +3,10 @@ Liste Teilnehmer:
 
 | Name          | Freitag           | Samstag           | Sonntag           | Github      | Bemerkung |
 | ------------- | ----------------- | ----------------- | ----------------- | ----------- | --------- |
-| Christian H.? |                   |                   |                   |             |           |
+| Christian H.? |                   |                   |                   | harryherold |           |
 | Mario B.      | ???               | 08 - 22           | 08 - 22           | bmario      |           |
-| Ronny B.?     |                   |                   |                   |             |           |
+| Phillip T.??  |                   |                   |                   |             |           |
+| Ronny B.?     |                   |                   |                   | hydroo      |           |
 | Sebastian O.  | 10 - 22           | 10 - 22           | 10 - 22           | blastmaster |           |
 | Sven F.?      |                   |                   |                   |             |           |
 | Thomas I.     | 08 - 22           | 08 - 18           | 08 - 22           | tilsche     |           |
