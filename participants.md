@@ -5,7 +5,7 @@ Liste Teilnehmer:
 | ------------- | ----------------- | ----------------- | ----------------- | ----------- | --------- |
 | Christian H.? |                   |                   |                   | harryherold |           |
 | Mario B.      | ???               | 08 - 22           | 08 - 22           | bmario      |           |
-| Phillip T.??  |                   |                   |                   |             |           |
+| Phillip T.??  |                   |                   |                   | Ferruck     |           |
 | Ronny B.?     |                   |                   |                   | hydroo      |           |
 | Sebastian O.  | 10 - 22           | 10 - 22           | 10 - 22           | blastmaster |           |
 | Sven F.?      |                   |                   |                   |             |           |
