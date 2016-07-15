@@ -4,14 +4,15 @@ Liste Teilnehmer:
 | Name          | Freitag           | Samstag           | Sonntag           | Github      | Bemerkung |
 | ------------- | ----------------- | ----------------- | ----------------- | ----------- | --------- |
 | Christian H.? |                   |                   |                   | harryherold |           |
+| Olaf K.?      |                   |                   |                   | krzikalla   |           |
 | Mario B.      | ???               | 08 - 22           | 08 - 22           | bmario      |           |
 | Phillip T.??  |                   |                   |                   | Ferruck     |           |
 | Ronny B.?     |                   |                   |                   | hydroo      |           |
 | Sebastian O.  | 10 - 22           | 10 - 22           | 10 - 22           | blastmaster |           |
-| Sven F.?      |                   |                   |                   |             |           |
+| Sven F.?      |                   |                   |                   | na-oma      |           |
 | Thomas I.     | 08 - 22           | 08 - 18           | 08 - 22           | tilsche     |           |
 | Tim H.?       |                   |                   |                   |             |           |
-| Michael W.??? |                   |                   |                   |             |           |
+| Michael W.??? |                   |                   |                   | Xaseron     |           |
 
 * * * * * * * * * * 
 Gefragt aber nicht dabei:
