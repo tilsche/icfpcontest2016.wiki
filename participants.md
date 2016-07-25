@@ -11,7 +11,7 @@ Liste Teilnehmer:
 | Sebastian O.  | 10 - 22           | 10 - 22           | 10 - 22           | blastmaster |              |
 | Sven F.?      |                   |                   |                   | na-oma      |              |
 | Thomas I.     | 08 - 22           | 08 - 18           | 08 - 22           | tilsche     |              |
-| Tim H.?       |                   |                   |                   |             |              |
+| Tim H.?       | 16-?              | Tagesformabhängig | Tagesformabhängig | thnn42      |              |
 | Michael W.??? |                   |                   |                   | Xaseron     |              |
 
 * * * * * * * * * * 
