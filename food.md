@@ -8,6 +8,7 @@
 # Getraenke
 
 * Vita Cola
+* Mate
 * Kafftee (Wer kann den Automaten bedienen? Absprache mit Freitags-Reinigungs-Dienst)
 
 
