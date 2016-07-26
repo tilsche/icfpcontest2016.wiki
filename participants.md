@@ -3,7 +3,7 @@ Liste Teilnehmer:
 
 | Name          | Freitag           | Samstag           | Sonntag           | Github      | Bemerkung    |
 | ------------- | ----------------- | ----------------- | ----------------- | ----------- | ------------ |
-| Christian H.? |                   |                   |                   | harryherold |              |
+| Christian H.  | 16 -19            | 11 - 19           | 11 - 19           | harryherold |              |
 | Olaf K.?      |                   |                   |                   | krzikalla   |              |
 | Mario B.      | ???               | 08 - 22           | 08 - 22           | bmario      |              |
 | Philipp T.    | 13 - 19           | 10 - 19           | 10 - 19           | Ferruck     | evtl. länger |
