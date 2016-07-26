@@ -7,7 +7,7 @@ Liste Teilnehmer:
 | Olaf K.?      |                   |                   |                   | krzikalla   |              |
 | Mario B.      | ???               | 08 - 22           | 08 - 22           | bmario      |              |
 | Philipp T.    | 13 - 19           | 10 - 19           | 10 - 19           | Ferruck     | evtl. länger |
-| Ronny B.?     |                   |                   |                   | hydroo      |              |
+| Ronny B.?     | 10 - ?18?         | 10 - ?18?         | 10 - ?18?         | hydroo      |              |
 | Sebastian O.  | 10 - 22           | 10 - 22           | 10 - 22           | blastmaster |              |
 | Sven F.?      |                   |                   |                   | na-oma      |              |
 | Thomas I.     | 08 - 22           | 08 - 18           | 08 - 22           | tilsche     |              |
