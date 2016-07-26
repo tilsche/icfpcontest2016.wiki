@@ -1,5 +1,6 @@
 Liste Teilnehmer:
 
+(Die Zeiten sind grobe Werte zur Raumplanung etc)
 
 | Name          | Freitag           | Samstag           | Sonntag           | Github      | Bemerkung    |
 | ------------- | ----------------- | ----------------- | ----------------- | ----------- | ------------ |
