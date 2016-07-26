@@ -4,6 +4,7 @@
 
 * Kekse
 * Wuerstchen
+* Gummibärchen
 
 # Getraenke
 
@@ -14,6 +15,7 @@
 
 # Mahlzeiten
 
+* Bürger bestellen
 * Doener
 * Pizza bestellen
 * ~~Mensa~~ (zu)
