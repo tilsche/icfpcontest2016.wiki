@@ -13,7 +13,7 @@ Liste Teilnehmer:
 | Sven F.?      |                   |                   |                   | na-oma      |              |
 | Thomas I.     | 09 - 22           | ?? - 22           | 08 - ??           | tilsche     |              |
 | Tim H.?       | 16-?              | Tagesformabhängig | Tagesformabhängig | thnn42      |              |
-| Michael W.??? |                   |                   |                   | Xaseron     |              |
+| Michael W.    | 10-15             | -                 | 11 - 19           | Xaseron     |              |
 
 * * * * * * * * * * 
 Gefragt aber nicht dabei:
