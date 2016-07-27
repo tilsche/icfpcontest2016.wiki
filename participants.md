@@ -11,7 +11,7 @@ Liste Teilnehmer:
 | Ronny B.?     | 10 - ?18?         | 10 - ?18?         | 10 - ?18?         | hydroo      |              |
 | Sebastian O.  | 11 - 22           | 12 - 22           | 12 - 22           | blastmaster |              |
 | Sven F.?      |                   |                   |                   | na-oma      |              |
-| Thomas I.     | 09 - 22           | 08 - 22           | 08 - [18|26]      | tilsche     |              |
+| Thomas I.     | 09 - 22           | 08 - 22           | 08 - [18/26]      | tilsche     |              |
 | Tim H.?       | 16-?              | Tagesformabh.     | Tagesformabh.     | thnn42      |              |
 | Michael W.    | 10-15             | -                 | 11 - 19           | Xaseron     |              |
 
