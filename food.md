@@ -5,6 +5,7 @@
 * Kekse
 * Wuerstchen
 * Gummibärchen
+* Nuesse
 
 # Getraenke
 
