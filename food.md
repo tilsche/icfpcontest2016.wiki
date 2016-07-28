@@ -6,6 +6,7 @@
 * Wuerstchen
 * Gummibärchen
 * Nuesse
+* Toffifee
 
 # Getraenke
 
