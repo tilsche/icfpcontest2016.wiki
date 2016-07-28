@@ -19,4 +19,4 @@
 * Bürger bestellen
 * Doener
 * Pizza bestellen
-* ~~Mensa~~ (zu)
+* Mensa [Fr Mittag+Abend](http://www.studentenwerk-dresden.de/mensen/speiseplan/w1-d5.html), [Sa Mittag+Abend Siedepkt](http://www.studentenwerk-dresden.de/mensen/speiseplan/w1-d6.html), [So Mittag Siedepkt](http://www.studentenwerk-dresden.de/mensen/speiseplan/w1-d0.html)
