@@ -7,9 +7,12 @@
 * Gummibärchen
 * Nuesse
 * Toffifee
+* Nimm Zwei Lachgummi
 
 # Getraenke
 
+* Cola
+* Mezzo Mix
 * Vita Cola
 * Mate
 * Kafftee (Wer kann den Automaten bedienen? Absprache mit Freitags-Reinigungs-Dienst)
