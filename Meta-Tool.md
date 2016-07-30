@@ -2,7 +2,7 @@
 
 ###This year's ICFPC problem is the NP-hard problem of sorting lists, but you are looking for a challenge ;)###
 
-After initializing your icfpc meta tool with `./init.py`, you add all the given tasks of unsorted lists with
+After initializing your Python3 icfpc meta tool with `./init.py`, you add all the given tasks of unsorted lists with
 ```
 ./add.py task example/tasks/1.txt example/tasks/2.txt example/tasks/3.txt
 ```
@@ -51,7 +51,7 @@ task:	example/tasks/3.txt
 score:	0
 ```
 
-Nice! You solved two tasks correctly! Let's compare our two programs:
+Nice! You solved two tasks correctly! Let's compare our two programs(you need to `pip install tabulate` or `pip3 install tabulate`):
 ```
 ./report.py
 ```
