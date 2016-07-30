@@ -105,7 +105,7 @@ but nobody implemented that command yet, you fail the lightning division and dec
 
 ![Derp](http://bestscreenwallpaper.pro/wp-content/uploads/2014/11/Cat-Picture-Crazy-Cat-Cats-12.jpg)
 
-Things to do to make this thing usable before the contest:
+###Things to do to make this thing usable before the contest:###
 
 1. Intelligent parallelization: If we have 24 cores, we wanna run 24 or 23 tasks in parallel, no more no less. Currently as many processes are created as there are tasks.
 1.5. Further: What happens if our program versions use multiple cores? Then we either have to limit the programs to 24/tasks cores, or our scheduler to 24/n tasks.
@@ -113,7 +113,7 @@ Things to do to make this thing usable before the contest:
 2.5. Problem with this: how to make sure `./run.py quick someversion.exe` gets executed immediately to get fast feedback while still running as many versions as possible in background. Either wait for all current runs to be finished, but this delays `quick` runs. Or cancel all current runs and only run those for the `quick` task. But then two guys want to execute `quick`, they cancel each other. So maybe introduce some Queue (in DB?)
 3.
 
-Nice to have:
+###Nice to have:###
 
 0. Pathing: currently you can store the same file twice: `./something.txt` and `something.txt`. Nothing makes the paths canonical.
 1. Currently "./add.py" just saves a path, if you overwrite the program, the stats become worthless, you have to copy your shit manually to fix some version. Maybe some automatic copying would be cool.
