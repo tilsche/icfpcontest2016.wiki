@@ -107,11 +107,10 @@ but nobody implemented that command yet, you fail the lightning division and dec
 
 ###Things to do to make this thing usable before the contest:###
 
-1. Intelligent parallelization: If we have 24 cores, we wanna run 24 or 23 tasks in parallel, no more no less. Currently as many processes are created as there are tasks.
-1.5. Further: What happens if our program versions use multiple cores? Then we either have to limit the programs to 24/tasks cores, or our scheduler to 24/n tasks.
-2. We want this to run 24/7 to always improve scores. Something like "./run.py explore" This would run every version on every task non-stop. Maybe prefer versions and tasks with fewer results. Even better: Monte Carlo Tree Search over all versions: find a balance of exploring promising versions and still making sure every version has some coverage.
-2.5. Problem with this: how to make sure `./run.py quick someversion.exe` gets executed immediately to get fast feedback while still running as many versions as possible in background. Either wait for all current runs to be finished, but this delays `quick` runs. Or cancel all current runs and only run those for the `quick` task. But then two guys want to execute `quick`, they cancel each other. So maybe introduce some Queue (in DB?)
-3.
+1. ~~Intelligent parallelization: If we have 24 cores, we wanna run 24 or 23 tasks in parallel, no more no less. Currently as many processes are created as there are tasks.~~ [1dca9d43a969](https://github.com/tilsche/icfpcontest2016/commit/1dca9d43a9696de026e437e11fd5eb07769b1400) only starts as many processes as there are cores.
+2. Further: What happens if our program versions use multiple cores? Then we either have to limit the programs to 24/tasks cores, or our scheduler to 24/n tasks. Or we trust our own programs ;)
+3. We want this to run 24/7 to always improve scores. Something like "./run.py explore" This would run every version on every task non-stop. Maybe prefer versions and tasks with fewer results. Even better: Monte Carlo Tree Search over all versions: find a balance of exploring promising versions and still making sure every version has some coverage.
+4. Problem with this: how to make sure `./run.py quick someversion.exe` gets executed immediately to get fast feedback while still running as many versions as possible in background. Either wait for all current runs to be finished, but this delays `quick` runs. Or cancel all current runs and only run those for the `quick` task. But then two guys want to execute `quick`, they cancel each other. We either need priorities or introduce some Queue (in DB?)
 
 ###Nice to have:###
 
