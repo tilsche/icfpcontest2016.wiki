@@ -1,1 +1,1 @@
-![](http://i0.kym-cdn.com/photos/images/facebook/000/068/108/HM446UQ6GA5GROAJXNHREYMR2VO7PKRA.jpeg)
+![](http://img.memecdn.com/dont-think-about-it_c_820511.webp)
