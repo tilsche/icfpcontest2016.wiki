@@ -1,3 +1,5 @@
+[Problem Description PDF](https://drive.google.com/file/d/0BwQpNipA7igIa0lhUjEwV3FBOTg/view)
+
 General Remarks
 ===============                                                                                                                                                               
                                                                                                                                                                               
@@ -88,3 +90,14 @@ Conversely, the following properties of an origami are irrelevant to its validit
 * Whether the destination position can be reached just by folding the paper, or it requires parallel transformation and/or rotation of the paper to be reached. 
 * Whether the paper is not folded at all. 
 
+Solution Evaluation
+-------------------
+
+Resemblance = area_and / area_or
+
+Scoring
+-------
+
+* Perfect solution means resemblance = 1.0
+* Problem-setting team receives `(5000 - s) / n` points, where s is the size of the problem and n the number of teams that submitted a perfect solution
+* The sum of scores for all imperfect solution times is `s / n`
