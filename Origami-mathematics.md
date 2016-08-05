@@ -1,3 +1,7 @@
+#What's possible with folds?
+
+See the [Huzita-Hatori axioms](https://en.wikipedia.org/wiki/Huzita%E2%80%93Hatori_axioms).
+
 #Get fractions of the length of an edge
 
 Use [Haga's theorem](https://en.wikipedia.org/wiki/Mathematics_of_paper_folding#Haga.27s_theorems).
