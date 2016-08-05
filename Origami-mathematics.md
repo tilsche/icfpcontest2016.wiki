@@ -1,0 +1,9 @@
+#Get fractions of the length of an edge
+
+Use [Haga's theorem](https://en.wikipedia.org/wiki/Mathematics_of_paper_folding#Haga.27s_theorems).
+
+Fold the edge to `1/2` and use one additional fold to get `1/3` of the length, one more to get `1/4` of the length and so on.
+
+![Haga's theorem.](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Haga_theorem_1.svg/585px-Haga_theorem_1.svg.png)
+
+If point `P` is at length `1/n` of the line `AB`, then the point `Q` is at `1/(n + 1)` of the line `BC`.
