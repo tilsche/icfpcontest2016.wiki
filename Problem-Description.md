@@ -4,7 +4,7 @@ General Remarks
 * Impossible folds are allowed (those that require paper to penetrate each other)                                                                                             
 * x and y coordinates are fractions a/b, c/d                                                                                                                                  
 * Size of a solution file is the number of non-space ASCII chars                                                                                                              
-* Playground: `http://2016sv.icfpcontest.org/play`                                                                                                                            
+* Playground: http://2016sv.icfpcontest.org/play                                                                       
                                                                                                                                                                               
 Problem Specification                                                                                                                                                         
 =====================                                                                                                                                                         
