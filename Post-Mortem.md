@@ -1,4 +1,4 @@
-### TLDR
+# TLDR
 
 * Top-down solver that folds along edges given in the skeleton.
 * Iterative deepening DFS brute force
@@ -7,7 +7,7 @@
 * Frustrating task for non geometry insiders
 * Lots of fun anyway
 
-### Preamble
+# Preamble
 
 We were quite hyped for this year's contest, but actually at first we were quite frustrated that the announcement of the contest dates was only done via twitter, while the official website continued to promise that "details will be announced in due time". We only noticed after someone on /r/icfpcontest posted the twitter it out. Seriously, announcing the dates exclusively on twitter is just a bewilderingly stupid way to make sure no one gets the memo. For some people, scheduling a free 3-day-weekend in summer is already incredibly difficult. _Please_, dear future contest organizers, put the date announcement on the official page **ASAP**.
 
@@ -23,9 +23,9 @@ We basically agreed on C++ for the solver. At first we figured that using the GN
 
 We popped together the primitives for problems & solutions and by the end of day 1 we could shift a unit square to another unit square given by a problem. We also got a crude visualization using gnuplot, it actually served us quite well, except for the guy with the mac. But we were nowhere near a real solver. In our discussion we couldn't really figure out whether to search starting at the unit square and folding (top-down) towards the silhouette or the other way around (bottom-up). Apparently, starting from the silhouette won't find anything but perfect solutions, while it seemed better at utilizing the skeleton. So we kind of started at both ends using two sub-teams. On the top-down approach initially we were lacking a good way to represent the origami during the fold. I was stuck in my mind with using a silhouette-type date (Polygon_with_holes) which is kind of impossible to fold. It wasn't until I got some fresh air while biking home after the first day when It dawned me that the solution structure (facets & source / destination positions) is much easier to fold. We also didn't have a way yet to create problems at the end of day 1, so we used the easiest fold we could think of and submitted a couple of shifted versions of it as problems to not waste all points.
 
-## Look here, my beautiful crane (resemblance 0.108591):
-
 <img src="https://raw.githubusercontent.com/tilsche/icfpcontest2016/post-mortem/figures/00101.txt_simple.png_target.png" width="400px">
+
+_Look here, my beautiful crane (resemblance 0.108591)_
 
 
 # Day 2
@@ -45,18 +45,17 @@ On day 2 we actually got started implementing the actual folding. The main probl
 
 This is the kind of just-sacrifice-this-one-black-goat type of stuff that makes geometry horrifying for outsiders. Seriously, -2 as a magic constant?! But it actually worked. So we started to write a quick random-fold tool to generate problems.
 
-### The dreaded task 98 ("windmill")
-
 <img src="https://github.com/tilsche/icfpcontest2016/raw/master/tasks/pictures/98.txt.png" width="400px">
 
+_The dreaded task 98 "windmill"_
 
 Before going on we took a quick look around the problems and found task 98. Having zero collective experience with origami and no notion of squash folds we actually sat there not being able to figure out how this is even possible. So we found this [amazing video](https://www.youtube.com/watch?v=v1r8eQJsrGg) and wasted some more time thinking on how to implement such a transition in multiple steps before giving up.
 
 By the end of day 2 we had a very simple brute force solver that moves the unit square to one of the vertices of the silhouette and then does a fixed number of folds along the lines inside the skeleton. Using the skeleton lines for folding might be clever, but I suspect this is not sufficient in all cases. We also had a really cool dashboard on the projector showing the current leaderboard and some info about our solutions. Unfortunately there were neither useful solutions nor was the submission system ready yet. So the best part of the dashboard was the /r/pandagif tile.
 
-### Hamsters, dashboard & pandas
-
 <img src="https://raw.githubusercontent.com/tilsche/icfpcontest2016/post-mortem/figures/zebra-infused-hamster-gathering.jpg" width="500px">
+
+_Hamsters, dashboard & pandas_
 
 # Day 3
 
@@ -69,15 +68,15 @@ While the top-down folding solver was progressing, the bottom-up efforts weren't
 
 Shortly after the leaderboard freeze, the whole meta-submission-tasking chain started working smoothly and our 'submitted perfect solutions' counter on the dashboard started to rise. We extended the move-rotate-fold brute force solver to an iterative deepening DFS and it could solve most problems with ~3 folds.
 
-## Look, my crane got even more beautiful (0.11811)
-
 <img src="https://raw.githubusercontent.com/tilsche/icfpcontest2016/post-mortem/figures/00101.txt_idfs.png_target.png" width="400px">
+
+_Look, my crane got even more beautiful (0.11811)_
 
 Turns out the most expensive operation was to compute the union and intersection for the resemblance, so we tried to optimize that - looking primarily for optimal solutions. After fixing a few more bugs introduced by "optimizations", two hours before the contest end, we got a breadth-first search that uses resemblance for prioritization. It was working very smoothly for some problems. In hindsight it was probably just good for the easy convex problems. We actually discussed convex problems, but never focused on writing a good solver for that. We got a few more perfect solutions from this solver, but for the last run it was tuned to use the number of folds in addition to the resemblance. That probably cost us a few more perfect solutions. We are very curious where we landed in the end. Hopefully the organizers don't actually hold back that info until September.
 
-## The crane in it's final form (0.399535)
-
 <img src="https://raw.githubusercontent.com/tilsche/icfpcontest2016/post-mortem/figures/00101.txt_bfs.png_target.png" width="400px">
+
+_The crane in it's final form (0.399535)_
 
 # Conclusion
 
